@@ -107,7 +107,7 @@ export const projectsData = [
     ],
     // Verified Live URL:
     // Deployed FinTrack instance (BuildSecure CypherCore bundle on Vercel with verified <title>FinTrack — Secure Finance</title>)
-    liveUrl: 'https://build-secure-cypher-core-bmbio5cbf-samikshaambati0369-alt.vercel.app/',
+    liveUrl: 'https://build-secure-cypher-core.vercel.app/',
     isLive: true,
     liveStatusText: 'Live Project Active',
     // Verified GitHub Repository:
