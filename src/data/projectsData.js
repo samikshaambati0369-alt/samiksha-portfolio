@@ -48,7 +48,7 @@ export const projectsData = [
       'Optimizing feature extraction algorithms for near real-time latency.',
     ],
     // Verified Live URL:
-    liveUrl: 'https://voxshield-6suul6uih-samikshaambati0369-alt.vercel.app/',
+    liveUrl: 'https://voxshield-ai-phi.vercel.app/',
     isLive: true,
     liveStatusText: 'Live Project Active',
     // Verified GitHub Repository:

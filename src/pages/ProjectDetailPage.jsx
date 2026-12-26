@@ -372,24 +372,26 @@ export default function ProjectDetailPage() {
         </section>
 
         {/* Technical Architecture Overview */}
-        <section className="space-y-6">
-          <h2 className="text-2xl sm:text-3xl font-black font-display uppercase tracking-tight text-black">
-            SYSTEM ARCHITECTURE
-          </h2>
+        {project.architecture && (
+          <section className="space-y-6">
+            <h2 className="text-2xl sm:text-3xl font-black font-display uppercase tracking-tight text-black">
+              SYSTEM ARCHITECTURE
+            </h2>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
-            {Object.entries(project.architecture).map(([key, desc]) => (
-              <div key={key} className="p-4 rounded-2xl bg-white border border-black/10 space-y-1.5">
-                <span className="text-[10px] text-black/40 font-bold uppercase tracking-wider block">
-                  {key.toUpperCase()} ARCHITECTURE
-                </span>
-                <p className="text-xs text-black/85 leading-relaxed font-sans">
-                  {desc}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-mono">
+              {Object.entries(project.architecture).map(([key, desc]) => (
+                <div key={key} className="p-4 rounded-2xl bg-white border border-black/10 space-y-1.5">
+                  <span className="text-[10px] text-black/40 font-bold uppercase tracking-wider block">
+                    {key.toUpperCase()} ARCHITECTURE
+                  </span>
+                  <p className="text-xs text-black/85 leading-relaxed font-sans">
+                    {desc}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Highlights & Challenges */}
         <section className="grid grid-cols-1 md:grid-cols-2 gap-8">
